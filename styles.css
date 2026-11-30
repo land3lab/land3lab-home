@@ -367,11 +367,23 @@ button{font:inherit;color:inherit}
 .foot-links a:hover{color:var(--orange)}
 .foot-copy{width:100%;font-size:11.5px;color:#767D80;letter-spacing:.02em;margin-top:4px}
 
-/* ---------- 등장 애니메이션 ---------- */
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.3,1)}
-.reveal.in{opacity:1;transform:none}
+/* ---------- 등장 애니메이션 (JS가 있을 때만 숨겼다가 보여줍니다) ---------- */
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.3,1)}
+.js .reveal.in{opacity:1;transform:none}
 .pop{animation:pop .32s ease both}
 @keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* ---------- 인쇄 · PDF ---------- */
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .nav{position:static;background:#fff}
+  .js .reveal{opacity:1!important;transform:none!important}
+  .hero{padding:48px 0 40px}
+  .sec{padding:36px 0}
+  .card,.band-in,.who-facts,.hero-panel{break-inside:avoid}
+  .hero-in{grid-template-columns:1fr}
+  .hero-panel{max-width:none;margin-top:24px}
+}
 
 /* ---------- 반응형 ---------- */
 @media (max-width:1020px){
@@ -413,7 +425,7 @@ button{font:inherit;color:inherit}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .reveal{opacity:1;transform:none;transition:none}
+  .js .reveal{opacity:1;transform:none;transition:none}
   .live i{animation:none}
   .pop{animation:none}
 }
