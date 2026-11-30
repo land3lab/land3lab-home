@@ -316,6 +316,7 @@ button{font:inherit;color:inherit}
   border-color:#F3DAC9;
 }
 .card-full .card-main{flex:1}
+.card-full .card-top{justify-content:flex-start;gap:12px}
 .card-full h3 small{font-size:12.5px;font-weight:600;color:var(--orange-deep);letter-spacing:0}
 .card-full p{max-width:62ch}
 .card-full .card-link{margin:0;padding:0 0 4px;border:0;flex:none;white-space:nowrap}
