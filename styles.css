@@ -292,8 +292,7 @@ button{font:inherit;color:inherit}
 .card:hover .card-link span{transform:translate(2px,-2px)}
 
 .card-wide{grid-column:span 2;background:linear-gradient(160deg,#2A3133 0%,#23292B 60%,#2F2A26 100%);border-color:#2F3638;color:#F4F0EC}
-.card-wide:hover{border-color:rgba(247,114,53,.55);box-shadow:0 22px 44px -24px rgba(35,41,43,.6)}
-.card-wide .tag{background:rgba(247,114,53,.16);color:#FFB08A;border:1px solid rgba(247,114,53,.28)}
+.card-wide:hover{border-color:rgba(247,114,53,.55);box-shadow:0 22px 44px -24px rgba(35,41,43,.6)}.card-wide .tag{background:rgba(247,114,53,.16);color:#FFB08A;border:1px solid rgba(247,114,53,.28)}
 .card-wide .card-n{color:#6F777A}
 .card-wide h3{color:#FBF8F5}
 .card-wide h3 small{color:#9AA1A4}
@@ -308,6 +307,18 @@ button{font:inherit;color:inherit}
   border-radius:7px;padding:3px 9px;
 }
 .grid-note{margin-top:26px;font-size:13px;color:var(--faint)}
+
+/* 동문회 — 마지막 줄 전체 폭 카드 */
+.card-full{
+  grid-column:span 3;
+  flex-direction:row;align-items:flex-end;gap:36px;
+  background:linear-gradient(100deg,#FFF7F1 0%,#FDF1E9 62%,#FBEDE3 100%);
+  border-color:#F3DAC9;
+}
+.card-full .card-main{flex:1}
+.card-full h3 small{font-size:12.5px;font-weight:600;color:var(--orange-deep);letter-spacing:0}
+.card-full p{max-width:62ch}
+.card-full .card-link{margin:0;padding:0 0 4px;border:0;flex:none;white-space:nowrap}
 
 /* ---------- 만든 사람 ---------- */
 .who-in{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
@@ -368,6 +379,7 @@ button{font:inherit;color:inherit}
   .hero-panel{max-width:520px}
   .grid{grid-template-columns:repeat(2,1fr)}
   .card-wide{grid-column:span 2}
+  .card-full{grid-column:span 2}
   .who-in{grid-template-columns:1fr;gap:40px}
   .pillars{grid-template-columns:1fr;gap:0}
   .pillar{padding:26px 0 0}
@@ -389,6 +401,8 @@ button{font:inherit;color:inherit}
   .stats dd{font-size:27px}
   .grid{grid-template-columns:1fr}
   .card-wide{grid-column:span 1}
+  .card-full{grid-column:span 1;flex-direction:column;align-items:stretch;gap:0}
+  .card-full .card-link{margin-top:18px;padding-top:12px;border-top:1px solid #F0DCCB}
   .card{min-height:0;padding:20px 20px 16px}
   .card h3{font-size:18.5px}
   .who-facts{padding:4px 20px 20px}
